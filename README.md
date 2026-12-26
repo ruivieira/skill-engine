@@ -70,4 +70,4 @@ Nigiri keeps discovery, frontmatter parsing and loading in its `plugins/skill` L
 
 ## License
 
-Licensed under either of Apache License, Version 2.0 or MIT license at your option.
+Licensed under the MIT license.
